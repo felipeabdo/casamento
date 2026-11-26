@@ -1,20 +1,36 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Projeto de Casamento
 
-# Run and deploy your AI Studio app
+Aplicação web do projeto de casamento, desenvolvida com React e TypeScript.
 
-This contains everything you need to run your app locally.
+## Tecnologias e integrações
 
-View your app in AI Studio: https://ai.studio/apps/5e93ea72-1c9d-4a7e-a5ca-7a266ebf42b6
+- React e Vite para a aplicação web.
+- TypeScript.
+- Google Gemini (`@google/genai`) para recursos assistidos por IA no construtor de páginas da área administrativa.
+- Firebase e Cloudinary para os serviços de dados e mídia configurados no projeto.
 
-## Run Locally
+A integração com Gemini é uma funcionalidade do produto e foi mantida. Este README substitui apenas o texto genérico de implantação do template inicial.
 
-**Prerequisites:**  Node.js
+## Desenvolvimento local
 
+Instale as dependências:
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```bash
+npm install
+```
+
+Inicie o servidor de desenvolvimento:
+
+```bash
+npm run dev
+```
+
+## Build
+
+```bash
+npm run build
+```
+
+## Configuração
+
+Configure no ambiente local e no serviço de hospedagem as variáveis exigidas pelas integrações utilizadas no projeto. Não versione chaves de API, tokens, senhas ou arquivos `.env` com credenciais.
